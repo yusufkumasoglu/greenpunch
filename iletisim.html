@@ -32,14 +32,19 @@
         <div class="section-header">
             <p class="section-tag">İLK ADIMI AT</p>
             <h2>BİZE <span class="highlight">ULAŞIN</span></h2>
+            <p class="section-sub">Online koçluk başvurusu veya programlar hakkındaki tüm soruların için formu doldurabilirsin.</p>
         </div>
 
         <div class="contact-container">
             <div class="contact-info">
                 <h3>GREENPUNCH</h3>
-                <p>Online koçluk başvurusu veya soruların için formu doldurabilirsin.</p>
-                <p><strong>E-posta:</strong> iletisim@greenpunch.com</p>
-                <p><strong>Instagram:</strong> @greenpunchfit</p>
+                <p>Tüm başvurular en geç 24 saat içinde incelenir ve sana en uygun başlangıç planıyla dönüş yapılır.</p>
+                <ul class="contact-meta">
+                    <li><strong>E-posta:</strong> iletisim@greenpunch.com</li>
+                    <li><strong>Instagram:</strong> @greenpunchfit</li>
+                    <li><strong>Çalışma Saatleri:</strong> Pazartesi – Cumartesi, 09:00 – 21:00</li>
+                    <li><strong>Konum:</strong> İstanbul / Online (Tüm Türkiye)</li>
+                </ul>
             </div>
 
             <form class="contact-form" name="basvuru" method="POST" data-netlify="true" netlify-honeypot="bot-field">
@@ -47,16 +52,48 @@
                 <p class="hidden-field"><label>Bunu doldurmayın: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
                 <input type="text" name="ad" placeholder="Adın Soyadın" autocomplete="name" required>
                 <input type="email" name="email" placeholder="E-posta Adresin" autocomplete="email" required>
+                <input type="tel" name="telefon" placeholder="Telefon Numaran (İsteğe bağlı)" autocomplete="tel">
                 <select name="paket" required>
                     <option value="">Paket Seç</option>
-                    <option value="baslangic">Başlangıç (1 Ay)</option>
-                    <option value="pro">Pro Değişim (3 Ay)</option>
-                    <option value="vip">VIP Performans (6 Ay)</option>
+                    <option value="baslangic">Başlangıç (1 Ay - 1.500 ₺)</option>
+                    <option value="pro">Pro Değişim (3 Ay - 3.900 ₺)</option>
+                    <option value="vip">VIP Performans (6 Ay - 6.900 ₺)</option>
                 </select>
-                <textarea name="mesaj" rows="3" placeholder="Hedefinden kısaca bahset..."></textarea>
-                <button type="submit" class="btn-primary full-width">Gönder</button>
+                <select name="hedef">
+                    <option value="">Ana Hedefin Nedir?</option>
+                    <option value="yag-yakimi">Yağ Yakımı &amp; Definasyon</option>
+                    <option value="kas-kazanimi">Kas Kazanımı &amp; Hacim</option>
+                    <option value="kondisyon">Kondisyon &amp; Performans</option>
+                    <option value="genel">Genel Sağlık &amp; Form</option>
+                </select>
+                <textarea name="mesaj" rows="4" placeholder="Mevcut boy/kilo, spor geçmişin ve hedefinden kısaca bahset..."></textarea>
+                <button type="submit" class="btn-primary full-width">Başvuruyu Gönder</button>
                 <p class="form-status" role="status" aria-live="polite"></p>
             </form>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-header">
+            <p class="section-tag">SONRAKİ ADIMLAR</p>
+            <h2>BAŞVURU <span class="highlight">SONRASI</span></h2>
+        </div>
+        <div class="features-grid" style="max-width:960px; margin:0 auto;">
+            <div class="info-card">
+                <div class="info-icon">1</div>
+                <h3>Form İnceleme</h3>
+                <p>Bilgilerin ve hedefin incelenerek sana özel ön değerlendirme hazırlanır.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">2</div>
+                <h3>İletişim &amp; Planlama</h3>
+                <p>E-posta veya WhatsApp üzerinden seninle iletişime geçilip başlangıç günü belirlenir.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">3</div>
+                <h3>Program Teslimi</h3>
+                <p>24–48 saat içinde antrenman ve beslenme programın elinde olur, süreç başlar.</p>
+            </div>
         </div>
     </section>
 
