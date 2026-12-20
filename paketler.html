@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0b0d0c">
+    <title>GreenPunch | Eğitim Paketleri</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo"><span>GREEN</span>PUNCH</a>
+        <button class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="site-nav">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="site-nav">
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="paketler.html" class="active">Paketler</a></li>
+                <li><a href="kocluk.html">Koçluk</a></li>
+                <li><a href="rehber.html">Rehber</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+        <a href="paketler.html" class="nav-btn">Başla</a>
+    </header>
+
+    <section id="paketler" class="section page-section">
+        <div class="section-header">
+            <p class="section-tag">ONLINE KOÇLUK</p>
+            <h2>EĞİTİM <span class="highlight">PAKETLERİ</span></h2>
+        </div>
+
+        <div class="cards-grid">
+            <div class="package-card">
+                <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" alt="Başlangıç Antrenman">
+                <div class="card-body">
+                    <h3>BAŞLANGIÇ</h3>
+                    <p class="duration">1 Aylık Program</p>
+                    <div class="price">1.500 ₺</div>
+                    <ul class="features">
+                        <li>Kişiye Özel Antrenman Planı</li>
+                        <li>Temel Beslenme & Kalori Planı</li>
+                        <li>Ayda 2 Kez Form Kontrolü</li>
+                    </ul>
+                    <a href="iletisim.html" class="btn-card">Başvur</a>
+                </div>
+            </div>
+
+            <div class="package-card featured">
+                <div class="badge">POPÜLER</div>
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" alt="Pro Değişim">
+                <div class="card-body">
+                    <h3>PRO DEĞİŞİM</h3>
+                    <p class="duration">3 Aylık Koçluk</p>
+                    <div class="price">3.900 ₺</div>
+                    <ul class="features">
+                        <li>Hipertrofi & Kondisyon Planı</li>
+                        <li>Haftalık Makro & Beslenme Takibi</li>
+                        <li>WhatsApp Birebir Destek</li>
+                    </ul>
+                    <a href="iletisim.html" class="btn-primary full-width">Hemen Katıl</a>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=80" alt="VIP Performans">
+                <div class="card-body">
+                    <h3>VIP PERFORMANS</h3>
+                    <p class="duration">6 Aylık Tam Takip</p>
+                    <div class="price">6.900 ₺</div>
+                    <ul class="features">
+                        <li>Tüm Pro Özellikleri Dahil</li>
+                        <li>Günlük Video Form Analizi</li>
+                        <li>Aylık 1-1 Görüntülü Görüşme</li>
+                    </ul>
+                    <a href="iletisim.html" class="btn-card">Başvur</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>
+            &copy; 2026 <span class="highlight">GreenPunch</span> Online Fitness Koçluğu |
+            <a href="https://github.com/yusufkumasoglu/greenpunch" target="_blank" rel="noopener">GitHub</a>
+        </p>
+    </footer>
+
+    <script>
+        (function () {
+            var header = document.querySelector('.navbar');
+            var toggle = document.querySelector('.menu-toggle');
+            function closeMenu() {
+                header.classList.remove('menu-open');
+                toggle.setAttribute('aria-expanded', 'false');
+                toggle.setAttribute('aria-label', 'Menüyü aç');
+            }
+            toggle.addEventListener('click', function () {
+                var open = header.classList.toggle('menu-open');
+                toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+                toggle.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
+            });
+            document.querySelectorAll('.nav-links a').forEach(function (a) {
+                a.addEventListener('click', closeMenu);
+            });
+        })();
+    </script>
+</body>
+</html>

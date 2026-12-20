@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0b0d0c">
+    <title>GreenPunch | Koçluk Sistemi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo"><span>GREEN</span>PUNCH</a>
+        <button class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="site-nav">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="site-nav">
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="paketler.html">Paketler</a></li>
+                <li><a href="kocluk.html" class="active">Koçluk</a></li>
+                <li><a href="rehber.html">Rehber</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+        <a href="paketler.html" class="nav-btn">Başla</a>
+    </header>
+
+    <section id="kocluk" class="section page-section dark-alt">
+        <div class="section-header">
+            <p class="section-tag">SÜREÇ NASIL İŞLİYOR?</p>
+            <h2>KOÇLUK <span class="highlight">SİSTEMİ</span></h2>
+        </div>
+
+        <div class="coaching-layout">
+            <div class="coaching-image">
+                <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=900&q=80" alt="Online Koçluk">
+            </div>
+            <div class="coaching-steps">
+                <div class="step-box">
+                    <span class="step-num">01</span>
+                    <div>
+                        <h4>Ön Görüşme & Analiz</h4>
+                        <p>Mevcut formun, hedeflerin ve ekipman imkanların değerlendirilir.</p>
+                    </div>
+                </div>
+                <div class="step-box">
+                    <span class="step-num">02</span>
+                    <div>
+                        <h4>Kişiye Özel Program</h4>
+                        <p>Sana özel antrenman ve beslenme yol haritası hazırlanır.</p>
+                    </div>
+                </div>
+                <div class="step-box">
+                    <span class="step-num">03</span>
+                    <div>
+                        <h4>Haftalık Takip</h4>
+                        <p>Ölçümlerin ve videoların incelenerek program düzenli güncellenir.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>
+            &copy; 2026 <span class="highlight">GreenPunch</span> Online Fitness Koçluğu |
+            <a href="https://github.com/yusufkumasoglu/greenpunch" target="_blank" rel="noopener">GitHub</a>
+        </p>
+    </footer>
+
+    <script>
+        (function () {
+            var header = document.querySelector('.navbar');
+            var toggle = document.querySelector('.menu-toggle');
+            function closeMenu() {
+                header.classList.remove('menu-open');
+                toggle.setAttribute('aria-expanded', 'false');
+                toggle.setAttribute('aria-label', 'Menüyü aç');
+            }
+            toggle.addEventListener('click', function () {
+                var open = header.classList.toggle('menu-open');
+                toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+                toggle.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
+            });
+            document.querySelectorAll('.nav-links a').forEach(function (a) {
+                a.addEventListener('click', closeMenu);
+            });
+        })();
+    </script>
+</body>
+</html>
